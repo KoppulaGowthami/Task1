@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Recipe Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Personal Recipe Book 🍲</h1>
+        <p>Add and view your favorite recipes here!</p>
+    </header>
+
+    <section>
+    <h2>Add Your Recipe</h2>
+    <form id="recipeForm">
+        <input type="text" id="recipeName" placeholder="Recipe Name" required><br>
+        <textarea id="ingredients" placeholder="Ingredients (comma-separated)" required></textarea><br>
+        <textarea id="steps" placeholder="Steps (comma-separated)" required></textarea><br>
+        <button type="submit">➕ Add Recipe</button>
+        <button onclick="showAlert()">Try now!</button>
+<script>
+  function showAlert() {
+    alert("It's Yummy!! Try this reciepe.");
+  }
+</script>
+    </form>
+    <div id="new-recipes"></div>
+</section>
+    <!-- Container for dynamically added recipes -->
+    <div id="new-recipes"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
